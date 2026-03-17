@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🏥 VoiceNav — Hospitalisation AI Assistant
 
 > **Agentic AI Internship Submission — Volo Health Insurance TPA**
