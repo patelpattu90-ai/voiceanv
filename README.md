@@ -257,6 +257,4 @@ python-multipart>=0.0.18
 
 > *Looking forward to building real healthcare automation with the Volo team.*
 =======
-# voiceanv
-Smart chatbot for healthcare management
->>>>>>> decc2538769965316a982c173e7c6df3422b709e
+
